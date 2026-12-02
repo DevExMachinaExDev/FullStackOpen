@@ -45,6 +45,15 @@ Checks for current events being done and is only started when the readystate is 
 - DOM is an API enabling modification of element trees.
 - previously in the above code we added to the ul branch  by adding li elements to it where the li is a smaller branch of the ul branch.
 
+## manipulating the document object from the console
+- Type document into console to access the html
+- you can create variables with a name and then methods that get them e.g. list = document.getElementsByTagName('ul')[0] is taking the first element in an element with the tag name ul which happens to be the only one in the example is 'notes'
+- foo = document.createElement('li') creates a list element.
+- foo.textContent = 'new text'
+- list.appendChild(foo) adds it to a list.
+- Even though it updates on browser refreshing will remove as its not been pushed to the server.
+
+
 
 
 

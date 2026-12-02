@@ -40,5 +40,11 @@ This code parses the JSON into data and then sets the list to be its elements.
 Checks for current events being done and is only started when the readystate is at the 4 position, so this happen on any state change but is blocked by the if statement when not appropriate to call the rest.
 - Event handler functions are called callback functions. This allows the browser to invoke the function at an appropriate time when events have occurred.
 
+## Document Object Model or DOM
+- HTML structures are tree structures, seen in elements tab and seen generally by the indentation of HTML code.
+- DOM is an API enabling modification of element trees.
+- previously in the above code we added to the ul branch  by adding li elements to it where the li is a smaller branch of the ul branch.
+
+
 
 

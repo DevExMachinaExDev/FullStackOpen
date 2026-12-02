@@ -11,4 +11,34 @@
 - Old browsers are dumb in traditional web apps they just fetch HTML data from the server and all app logic is on the server.
 
 ## Running application logic in the browser
-- 
+- In the network tab of the developer console window you can see that different types of requests.
+- There are different requests such as for images, javascript code, css, html etc.
+- xhttp.open('GET', '/data.json', true)
+xhttp.send() These two lines do a HTTP GET request to the servers /data.json file.
+- Javascript code here downloads the JSON data and forms a bullet point list from the note contents
+- const data = JSON.parse(this.responseText)
+console.log(data)
+
+var ul = document.createElement('ul')
+ul.setAttribute('class', 'notes')
+
+data.forEach(function(note) {
+  var li = document.createElement('li')
+
+  ul.appendChild(li)
+  li.appendChild(document.createTextNode(note.content))
+})
+
+document.getElementById('notes').appendChild(ul)
+
+This code parses the JSON into data and then sets the list to be its elements.
+- ul tag is an unorderedlist
+- li tag is a list item. Only the content not the time stamps is added here.
+- The console.log is displayed in the console window of the developer tools.
+- code for opening the data comes before the send.... why? Its because this linexhttp.onreadystatechange = function() {
+  if (this.readyState == 4 && this.status == 200)
+Checks for current events being done and is only started when the readystate is at the 4 position, so this happen on any state change but is blocked by the if statement when not appropriate to call the rest.
+- Event handler functions are called callback functions. This allows the browser to invoke the function at an appropriate time when events have occurred.
+
+
+

@@ -67,6 +67,14 @@ Checks for current events being done and is only started when the readystate is 
 - Elements tab of the dev tools allows you to see the styles.
 - if you change elements in the console they will not be permanent unless pushed to the server.
 
+## Loading a page containing javascript
+- the below happen in order
+- Browser fetches HTML this shows the page structure from the server using HTTP GET.
+- HTML code links cause CSS to be fetcheed with CSS GET
+- Javascript is also fetched.
+- Browser executes Javascript code. This code contains a HTTP GET returning the notes as JSON data.
+- When the data has been fetched the conditions of the Javascrip method are fulfilled and an even handler renders the notes onto the page.
+
 
 
 

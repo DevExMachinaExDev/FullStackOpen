@@ -75,6 +75,24 @@ Checks for current events being done and is only started when the readystate is 
 - Browser executes Javascript code. This code contains a HTTP GET returning the notes as JSON data.
 - When the data has been fetched the conditions of the Javascrip method are fulfilled and an even handler renders the notes onto the page.
 
+## Forms and HTTP Post
+- Form elements are a way of users interacting with a website they are made up of form controls/widgets which are things like radial buttons and text boxes etc.
+- in our example the button on the form causes it to update.
+- HTTP code 302 = URL redirect
+- Network tab -> select request in list -> Payload tells you what was submitted in the form.
+- <form action="/new_Note" method="POST"> define submitting the form is done as a HTTP POST request.
+- app.post('/new_note', (req, res) => {
+  notes.push({
+    content: req.body.note,
+    date: new Date(),
+  })
+
+  return res.redirect('/notes')
+})
+
+this code on the server is responsible for the post request it is creating the content and returning it.
+- Server does not save to a database therefore notes disappear when the server resets
+
 
 
 

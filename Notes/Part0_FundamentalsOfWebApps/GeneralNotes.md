@@ -53,6 +53,20 @@ Checks for current events being done and is only started when the readystate is 
 - list.appendChild(foo) adds it to a list.
 - Even though it updates on browser refreshing will remove as its not been pushed to the server.
 
+## CSS
+- Cascading style sheets language determines page appearance
+- . is class selector
+- . is followed by name of the class
+- classes are attributes which can be added to html elements
+- HTML decides the classes as such <div class = "notes"> The code here means the div hnow has the class notes which css refers to.
+- .container {
+  padding: 10px;
+  border: 1px solid;
+} A class with container here are outlined with a 1 pixel wide border and 10 pixel padding leaving 10px of empty space.
+- classes are not the only attributes a html element can have, id can help javascript find that element for example.
+- Elements tab of the dev tools allows you to see the styles.
+- if you change elements in the console they will not be permanent unless pushed to the server.
+
 
 
 

@@ -136,3 +136,9 @@ this code sents to the server.
 - Sends with a HTTP post request, in hson format, with header content type as a Json string.
 
 
+## Javascript libraries
+- vanilla JS contains onle DOM API and JS
+- JQuery is a library with easier to use tools than DOM
+- It was supposed to be cross browser compatible however JS has advanced so much it is now likely not useful.
+- SPA lenf themselves to BackbonJS and AngularJS but their popularity has diminished.
+- The current most popular is the React library.

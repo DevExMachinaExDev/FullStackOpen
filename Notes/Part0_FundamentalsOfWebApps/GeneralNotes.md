@@ -150,3 +150,6 @@ this code sents to the server.
 - Front end is JS and the browser Back end is the server.
 - basically full stack means doing the lot!
 
+## Javascript fatigue
+- Javascript runs asyncronously, constantly changes and causes a lot of challenges.
+- Javascript fatigue is fatigue from how quickly libraries tools and the language change.

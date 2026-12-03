@@ -142,3 +142,11 @@ this code sents to the server.
 - It was supposed to be cross browser compatible however JS has advanced so much it is now likely not useful.
 - SPA lenf themselves to BackbonJS and AngularJS but their popularity has diminished.
 - The current most popular is the React library.
+
+## Full stack web development
+- Two layers
+- browser closer to the end-user and is top layer
+- server is the bottom one there is often a database at the server layer also.
+- Front end is JS and the browser Back end is the server.
+- basically full stack means doing the lot!
+

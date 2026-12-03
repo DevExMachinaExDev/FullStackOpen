@@ -93,7 +93,11 @@ Checks for current events being done and is only started when the readystate is 
 this code on the server is responsible for the post request it is creating the content and returning it.
 - Server does not save to a database therefore notes disappear when the server resets
 
-
+## AJAX
+- Outdated from the early 2000s
+- AJAX = Asynchronous Javascript and XML
+- allows data to be fetched with Javascript without needing to rerender the page.
+- URLS as used in this AJAX example about are unnaceptable as they dont use RESTful API's
 
 
 

@@ -99,5 +99,40 @@ this code on the server is responsible for the post request it is creating the c
 - allows data to be fetched with Javascript without needing to rerender the page.
 - URLS as used in this AJAX example about are unnaceptable as they dont use RESTful API's
 
+## Single page app
+- Pages that are a single page app use the SPA style (single page app)
+- they don't fetch all the pages seperately but comprise only one HTML page fetched from the server with contents manipulated with JS (Javascript) executed by the browser.
+- The form has no Action or method attributes to define where to send the input data when pressing send only one request is sent to the server
+- POST request sends the new note already as JSON Data.
+- The content-type is  application.json
+- The server responds with a 201 created as there are no redirects used the browser stays on the same page.
+- The Javascript handles the behaviour in browser.
+- var form = document.getElementById('notes_form')
+form.onsubmit = function(e) {
+  e.preventDefault()
+
+  var note = {
+    content: e.target.elements[0].value,
+    date: new Date(),
+  }
+
+  notes.push(note)
+  e.target.elements[0].value = ''
+  redrawNotes()
+  sendToServer(note)
+}
+document.getElementById('notes_form') gets the HTML form element by that ID then subscribes to the onsubmit event.
+- prevent default stops the default method from firing.
+- The code then just pushes to the list and rerenders the list.
+- var sendToServer = function(note) {
+  var xhttpForPost = new XMLHttpRequest()
+  // ...
+
+  xhttpForPost.open('POST', '/new_note_spa', true)
+  xhttpForPost.setRequestHeader('Content-type', 'application/json')
+  xhttpForPost.send(JSON.stringify(note))
+}
+this code sents to the server.
+- Sends with a HTTP post request, in hson format, with header content type as a Json string.
 
 

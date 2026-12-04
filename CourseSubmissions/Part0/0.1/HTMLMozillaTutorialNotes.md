@@ -2,6 +2,7 @@
 
 - Hyper text markup language
 - Uses a series of elements to enclose text content in particular ways
+- Note that text is between two element tags and the ending tag has a forward slash in it e.g. <p>This is a paragraph.</p>
 - <p> paragraph
 - <li> list elements as bullet points
 - HTML also makes text and images link to other webpages and embeds videos images data tables etc.
@@ -18,3 +19,7 @@
 
 ## Marking up text
 - <h1> to <h6> different heading sizes.
+
+## Paragraphs
+- used regularly for containing paragraphs of text
+- <p>This is a paragraph.</p>

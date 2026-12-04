@@ -46,3 +46,14 @@
 - text-align allows aligning text to the centre
 - letter-spacing allows you to adjust the spacing between letters.
 - line-height allows you to multiply the height of text by the given value.
+
+## CSS is all about boxes
+- html elements are boxes that sit on top of or inside eachother referred to as the box model.
+- padding = space around content.
+- border = line around padding
+- margin = space outside the border
+- width = width of box.
+- background-color: color behind content and padding
+- color = color of the content 
+- text-shadow = drop shadow on text
+- display = the display mode.

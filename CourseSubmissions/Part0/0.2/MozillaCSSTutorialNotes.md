@@ -27,3 +27,22 @@
 - Class Selector: Selects elements with a specific class using . e.g. .button.
 - ID Selector: Selects a unique element using its ID using # e.g. #unique-id.
 - Universal Selector: Selects all elements using *.
+
+## Improving the text
+- There are a few web safe fonts that are available on most computer systems but outside of that you will have to either include them in the site files or reference them from a third part e.g. https://fonts.google.com/
+- html 
+{
+  font-size: 10px; 
+  font-family: "Michroma", sans-serif;
+}
+
+/* FONTS - code copied from 3rd party websites to use for fonts. */
+.michroma-regular 
+{
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} Above code allows you to set all the HTML to the same font. using font family and setting the font lower.
+- text-align allows aligning text to the centre
+- letter-spacing allows you to adjust the spacing between letters.
+- line-height allows you to multiply the height of text by the given value.

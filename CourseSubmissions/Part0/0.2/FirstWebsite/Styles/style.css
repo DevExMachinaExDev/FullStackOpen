@@ -1,3 +1,27 @@
-p {
+html 
+{
+  font-size: 10px; 
+  font-family: "Michroma", sans-serif;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li 
+{
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
   color: red;
+}
+
+/* FONTS - code copied from 3rd party websites to use for fonts. */
+.michroma-regular 
+{
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }

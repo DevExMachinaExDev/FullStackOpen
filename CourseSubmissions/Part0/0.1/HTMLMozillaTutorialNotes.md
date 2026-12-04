@@ -23,3 +23,17 @@
 ## Paragraphs
 - used regularly for containing paragraphs of text
 - <p>This is a paragraph.</p>
+
+## Lists
+- Are used for when there are lists of information.
+- 2 main types, ordered lists where the order does matter and unordered lists where it doesn't.
+- list items act as children of the  list.
+- <ol> 
+  <li> This is a list item.
+  <li> This is also a list item.
+</ol> Ordered list structure
+- <ul> 
+  <li> This is a list item.
+  <li> This is also a list item.
+</ul> UnOrdered list structure
+- 

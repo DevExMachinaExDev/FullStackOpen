@@ -36,4 +36,9 @@
   <li> This is a list item.
   <li> This is also a list item.
 </ul> UnOrdered list structure
-- 
+
+## Links
+- <a href="https://www.mozilla.org/en-US/about/manifesto/">
+  Mozilla Manifesto </a>
+- Mozilla manifesto above is the text the link shows and the href is the address.
+- do not omit the https://

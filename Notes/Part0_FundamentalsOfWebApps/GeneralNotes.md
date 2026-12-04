@@ -140,7 +140,7 @@ this code sents to the server.
 - vanilla JS contains onle DOM API and JS
 - JQuery is a library with easier to use tools than DOM
 - It was supposed to be cross browser compatible however JS has advanced so much it is now likely not useful.
-- SPA lenf themselves to BackbonJS and AngularJS but their popularity has diminished.
+- SPA lend themselves to BackbonJS and AngularJS but their popularity has diminished.
 - The current most popular is the React library.
 
 ## Full stack web development

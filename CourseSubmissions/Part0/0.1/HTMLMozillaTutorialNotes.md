@@ -12,4 +12,9 @@
 - <meta name="viewport" content="width=device-width"> makes sure that the page only renders in the viewport especially relevant to prevent mobil devices not fitting the content.
 - <title> title in browser tab and description when bookmarked.
 - <body> contains the content to display on the web page.
+
+## Embedding images
 - <img src="" alt="My test image" /> How we display images. src is the location of the image file, alt text should be descriptive of image as displayed when not loading correctly or for disability purposes
+
+## Marking up text
+- <h1> to <h6> different heading sizes.

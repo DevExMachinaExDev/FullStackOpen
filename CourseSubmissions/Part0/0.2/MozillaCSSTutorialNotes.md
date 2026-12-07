@@ -57,3 +57,8 @@
 - color = color of the content 
 - text-shadow = drop shadow on text
 - display = the display mode.
+
+## changing the page colour
+- html{} selects entire document
+- background-color: #00539f; sets the background colour to the hex value
+

@@ -5,7 +5,8 @@ html
   font-family: "Michroma", sans-serif;
 }
 
-body {
+body 
+{
   width: 600px;
   margin: 0 auto;
   background-color: #ff9500;
@@ -13,7 +14,8 @@ body {
   border: 5px solid black;
 }
 
-h1 {
+h1 
+{
   font-size: 60px;
   text-align: center;
   margin: 0;
@@ -29,6 +31,13 @@ li
   line-height: 2;
   letter-spacing: 1px;
   color: red;
+}
+
+img
+{
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
 }
 
 /* FONTS - code copied from 3rd party websites to use for fonts. */

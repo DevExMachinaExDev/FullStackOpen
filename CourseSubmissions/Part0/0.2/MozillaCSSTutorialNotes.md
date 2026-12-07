@@ -77,4 +77,9 @@ padding-left: 20px;
 - margin: 0; sets default h1 margins to 0 as default usually has a gap
 - text-shadow: 3px 3px 1px black; drop shadow for text and its offset and size and color.
 
+## Centering the image
+- display: block; changes it from being inline display type which does not take margin values
+- margin: 0 auto; now that it is a block display type this margin will work as expected
+- max-width: 100%; this means the picture will only stretch to the size of its pixels and no further
+- 
 

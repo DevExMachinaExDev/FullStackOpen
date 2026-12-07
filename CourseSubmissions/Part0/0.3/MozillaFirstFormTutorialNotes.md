@@ -29,3 +29,5 @@
 </p> 
 - type attribute of button is either submit(sends data to defined webpage), reset(all forms widgets = default value DON'T USE!), button (does nothing without additional JS)
 
+## Basic form styling
+- Use a CSS file and a link to style it just like any other HTML

@@ -21,3 +21,11 @@
 - type="email" allows insurance that the inputted text has an email format.
 - void elements do not need closing tag e.g. <input> does not need </input>
 - Text boxes default text goes in the value property but for a textArea it goes in between the html tags.
+
+## The <button> element
+- allows to submit data when the form is done.
+- <p class="button">
+  <button type="submit">Send your message</button>
+</p> 
+- type attribute of button is either submit(sends data to defined webpage), reset(all forms widgets = default value DON'T USE!), button (does nothing without additional JS)
+

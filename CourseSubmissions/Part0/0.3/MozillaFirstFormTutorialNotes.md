@@ -20,4 +20,4 @@
 - <input type="text" id="name" name="user_name" /> an input type of a text box given an ide and a name
 - type="email" allows insurance that the inputted text has an email format.
 - void elements do not need closing tag e.g. <input> does not need </input>
-- Text area
+- Text boxes default text goes in the value property but for a textArea it goes in between the html tags.

@@ -10,4 +10,8 @@
 - Have a design for the webpage in mind before starting.
 - You can do this on paper or using a web designing tool.
 
-## 
+## Implementing our form HTML
+- <form action="/my-handling-form-page" method="post">…</form> Defines a form, like a section or footer
+- Action attribute defines the url where the forms collected data is sent when submitted.
+- method = The HTTP method to send data (usually get or post).
+

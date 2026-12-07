@@ -5,4 +5,9 @@
 - Made up of form controls. Things such as: multi line text fields, dropdown boxes, buttons, checkboxes or radio buttons.
 - can be programmed to enforce formats or values and can be paired with text labels for visually impaired users.
 
+## Designing your form
+- Worth looking at UX principles
+- Have a design for the webpage in mind before starting.
+- You can do this on paper or using a web designing tool.
+
 ## 

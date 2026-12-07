@@ -31,3 +31,8 @@
 
 ## Basic form styling
 - Use a CSS file and a link to style it just like any other HTML
+
+## Sending form data to your web server
+- form <action> attrivue defines where to send form data.
+- data is sent as name-value pairs therefore the names are important when sending (think JSON).
+- The server side will be sent each form element with its name and value and each server side language has its own way of dealing with this.

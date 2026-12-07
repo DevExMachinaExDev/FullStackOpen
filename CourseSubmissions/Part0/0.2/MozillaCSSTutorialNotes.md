@@ -81,5 +81,5 @@ padding-left: 20px;
 - display: block; changes it from being inline display type which does not take margin values
 - margin: 0 auto; now that it is a block display type this margin will work as expected
 - max-width: 100%; this means the picture will only stretch to the size of its pixels and no further
-- 
+- Text boxes default text goes in the value property but for a textArea it goes in between the html tags.
 

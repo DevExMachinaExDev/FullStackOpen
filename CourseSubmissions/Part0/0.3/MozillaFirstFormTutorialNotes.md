@@ -15,3 +15,9 @@
 - Action attribute defines the url where the forms collected data is sent when submitted.
 - method = The HTTP method to send data (usually get or post).
 
+## The <label>, <input>, and <textarea> elements
+- <label for="name">Name:</label> how you associate label with below form element allowing different controls to select it, 
+- <input type="text" id="name" name="user_name" /> an input type of a text box given an ide and a name
+- type="email" allows insurance that the inputted text has an email format.
+- void elements do not need closing tag e.g. <input> does not need </input>
+- Text area

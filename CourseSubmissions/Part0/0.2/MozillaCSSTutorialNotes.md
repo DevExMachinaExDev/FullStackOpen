@@ -72,3 +72,9 @@
 padding-right: 20px;
 padding-bottom: 20px;
 padding-left: 20px;
+
+## Positioning and styling the main page title
+- margin: 0; sets default h1 margins to 0 as default usually has a gap
+- text-shadow: 3px 3px 1px black; drop shadow for text and its offset and size and color.
+
+

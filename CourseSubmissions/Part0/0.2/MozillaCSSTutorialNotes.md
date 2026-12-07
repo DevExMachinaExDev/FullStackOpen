@@ -62,3 +62,13 @@
 - html{} selects entire document
 - background-color: #00539f; sets the background colour to the hex value
 
+## Styling the body
+- width: 600px; forces the body width to be that many pixels wide
+- margin: 0 auto; no margin. auto keyword does it to both left and right
+- background-color: #ff9500; background colour change for just this element.
+- padding: 0 20px 20px 20px; space around the content each value is a different side.
+- border: 5px solid black; width and colour of the border all around the body.
+- Some properties have shorthand versions e.g padding is shorthand for: padding-top: 0;
+padding-right: 20px;
+padding-bottom: 20px;
+padding-left: 20px;
